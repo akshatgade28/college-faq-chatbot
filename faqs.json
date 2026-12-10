@@ -1,0 +1,201 @@
+{
+  "note": "SAMPLE DATA — placeholder answers, replace with your college's real information",
+  "faqs": [
+    {
+      "id": "admission-process",
+      "category": "Admissions",
+      "question": "How do I apply for admission?",
+      "keywords": ["admission process", "apply", "application form", "enrol", "join the college", "get admitted"],
+      "answer": "Admissions follow the process set by the admission authority for your course. The steps and forms are published on the official college website and notice board — check there for the current procedure."
+    },
+    {
+      "id": "admission-documents",
+      "category": "Admissions",
+      "question": "What documents are needed for admission?",
+      "keywords": ["documents required", "certificates", "marksheet", "papers to submit", "document list"],
+      "answer": "You will usually need your previous marksheets, identity proof and the certificates listed in the admission notice. The exact list is given by the admissions office — please confirm with them before you come."
+    },
+    {
+      "id": "eligibility",
+      "category": "Admissions",
+      "question": "What is the eligibility for the course?",
+      "keywords": ["eligibility criteria", "who can apply", "minimum marks", "cut off", "qualify", "entrance"],
+      "answer": "Eligibility depends on the course and the rules of the admission authority for that year. The current criteria are in the admission brochure on the official college website."
+    },
+    {
+      "id": "fees-amount",
+      "category": "Fees",
+      "question": "What is the fee structure?",
+      "keywords": ["fees", "tuition fee", "how much does it cost", "course fee", "fee amount", "yearly fee"],
+      "answer": "The fee structure is different for each course and category and is revised from time to time. The accounts office and the official college website have the current figures."
+    },
+    {
+      "id": "fees-payment",
+      "category": "Fees",
+      "question": "How can I pay my fees?",
+      "keywords": ["fee payment", "pay online", "payment mode", "installments", "fee deadline", "last date to pay"],
+      "answer": "Fee payment options and the last date are announced by the accounts office. Check the latest fee notice or ask at the accounts office for the accepted payment modes."
+    },
+    {
+      "id": "scholarship",
+      "category": "Fees",
+      "question": "Are scholarships available?",
+      "keywords": ["scholarship", "financial aid", "fee concession", "freeship", "fee waiver", "funding help"],
+      "answer": "Scholarships and fee concessions may be available through government schemes and other bodies. The scholarship section of the college office can tell you which schemes are open and how to apply."
+    },
+    {
+      "id": "exam-timetable",
+      "category": "Exams",
+      "question": "When are the exams?",
+      "keywords": ["exam dates", "exam timetable", "exam schedule", "semester exam", "test dates", "when is the exam"],
+      "answer": "Exam dates are announced on the official notice board and college website — check there for the current timetable."
+    },
+    {
+      "id": "exam-results",
+      "category": "Exams",
+      "question": "Where can I check my results?",
+      "keywords": ["result", "marks", "grade card", "marksheet", "see my score", "result declared"],
+      "answer": "Results are published through the official channel used by the exam section. You will normally need your seat or roll number to look them up — ask the exam section if you cannot find yours."
+    },
+    {
+      "id": "exam-revaluation",
+      "category": "Exams",
+      "question": "How do I apply for revaluation?",
+      "keywords": ["revaluation", "rechecking", "photocopy of answer sheet", "recheck my paper", "re-evaluation"],
+      "answer": "Revaluation and photocopy requests are handled by the exam section within a fixed window after results. The form, fee and last date are given in the notice released with the results."
+    },
+    {
+      "id": "exam-backlog",
+      "category": "Exams",
+      "question": "What happens if I fail a subject?",
+      "keywords": ["backlog", "kt", "atkt", "failed", "re-exam", "supplementary exam", "repeat exam"],
+      "answer": "If you do not clear a subject you can usually reappear in a later exam cycle, following the rules of the university or exam authority. The exam section can explain the rules that apply to your course."
+    },
+    {
+      "id": "hall-ticket",
+      "category": "Exams",
+      "question": "How do I get my hall ticket?",
+      "keywords": ["hall ticket", "admit card", "exam entry", "seat number"],
+      "answer": "Hall tickets are issued by the exam section before each exam. Watch the notice board for when and how to collect or download yours."
+    },
+    {
+      "id": "attendance",
+      "category": "Academics",
+      "question": "What is the attendance requirement?",
+      "keywords": ["attendance", "minimum attendance", "defaulter", "bunk", "absent", "short attendance"],
+      "answer": "A minimum attendance is required in every subject, as set by the college and university rules. Your class teacher or the department office can tell you the current requirement and your own record."
+    },
+    {
+      "id": "class-timetable",
+      "category": "Academics",
+      "question": "Where can I find my class timetable?",
+      "keywords": ["lecture timetable", "class schedule", "lecture timings", "college timings", "what time do classes start"],
+      "answer": "Class timetables are shared by each department at the start of the term, usually on the department notice board. Ask your class teacher or class representative for the latest copy."
+    },
+    {
+      "id": "syllabus",
+      "category": "Academics",
+      "question": "Where can I get the syllabus?",
+      "keywords": ["syllabus", "curriculum", "course content", "subjects in my semester", "what will be taught"],
+      "answer": "The syllabus is set by the university or academic board and is shared by your department. You can ask your subject teacher or check the academics section of the official website."
+    },
+    {
+      "id": "academic-calendar",
+      "category": "Academics",
+      "question": "When do holidays and the new term start?",
+      "keywords": ["academic calendar", "holidays", "vacation", "term start", "semester start", "college reopen"],
+      "answer": "Term dates and holidays are listed in the academic calendar, which the college publishes for each year. Check the notice board or the official website for the current calendar."
+    },
+    {
+      "id": "library",
+      "category": "Campus",
+      "question": "What are the library timings and rules?",
+      "keywords": ["library", "borrow books", "issue a book", "library card", "reading room", "return book"],
+      "answer": "The library lends books to students with a valid library or ID card. Opening hours and borrowing limits are displayed at the library — the library staff can help with anything specific."
+    },
+    {
+      "id": "hostel",
+      "category": "Campus",
+      "question": "Is there a hostel facility?",
+      "keywords": ["hostel", "accommodation", "stay", "room", "pg", "where can i live"],
+      "answer": "Please ask the college office whether hostel accommodation or help with finding a place to stay is available at present. This sample data does not include that information."
+    },
+    {
+      "id": "canteen",
+      "category": "Campus",
+      "question": "Is there a canteen on campus?",
+      "keywords": ["canteen", "food", "cafeteria", "lunch", "mess", "eat"],
+      "answer": "Details of the canteen and its timings are available on campus. Ask at the college office or a senior student for the current arrangements."
+    },
+    {
+      "id": "wifi",
+      "category": "Campus",
+      "question": "How do I connect to the campus Wi-Fi?",
+      "keywords": ["wifi", "internet", "network access", "computer lab", "login for internet"],
+      "answer": "Internet and lab access are managed by the IT or computer centre staff. They can tell you how student access works and what you need to sign in."
+    },
+    {
+      "id": "id-card",
+      "category": "Campus",
+      "question": "How do I get or replace my ID card?",
+      "keywords": ["id card", "identity card", "lost id", "duplicate id card", "student card"],
+      "answer": "ID cards are issued by the college office after admission. If yours is lost or damaged, the office will tell you the procedure for a duplicate."
+    },
+    {
+      "id": "transport",
+      "category": "Campus",
+      "question": "How do I reach the college?",
+      "keywords": ["transport", "bus", "train", "travel", "railway concession", "commute", "location", "address", "directions"],
+      "answer": "The college address and directions are on the official website. For student travel concession forms, ask at the college office."
+    },
+    {
+      "id": "placements",
+      "category": "Career",
+      "question": "How do campus placements work?",
+      "keywords": ["placement", "job", "companies visiting", "recruitment", "campus interview", "package", "hiring"],
+      "answer": "Placements are coordinated by the training and placement cell. They announce eligibility, registration and schedules to eligible students — contact the cell for the current process."
+    },
+    {
+      "id": "internships",
+      "category": "Career",
+      "question": "How can I get an internship?",
+      "keywords": ["internship", "intern", "industrial training", "summer training", "work experience"],
+      "answer": "Internship opportunities are shared by the training and placement cell and by departments when available. Your faculty mentor can also guide you on finding and reporting an internship."
+    },
+    {
+      "id": "clubs",
+      "category": "Student life",
+      "question": "What clubs and student activities can I join?",
+      "keywords": ["clubs", "committees", "student chapter", "extra curricular", "join a club", "technical club", "cultural"],
+      "answer": "Student clubs and committees usually invite new members at the start of the academic year. Look out for their notices or ask a senior student how to join."
+    },
+    {
+      "id": "events",
+      "category": "Student life",
+      "question": "When is the college festival?",
+      "keywords": ["fest", "festival", "events", "tech fest", "cultural event", "sports day", "hackathon"],
+      "answer": "Festivals, sports and technical events are announced by the organising committees during the year. Dates are shared on the notice board and official college channels."
+    },
+    {
+      "id": "certificates",
+      "category": "Office",
+      "question": "How do I get a bonafide certificate?",
+      "keywords": ["bonafide", "certificate request", "transcript", "leaving certificate", "letter from college", "bonafide letter"],
+      "answer": "Certificates such as bonafide letters and transcripts are issued by the college office on application. Ask the office for the form, any fee and how long it takes."
+    },
+    {
+      "id": "contact",
+      "category": "Office",
+      "question": "How do I contact the college office?",
+      "keywords": ["contact", "phone number", "email", "office timings", "helpdesk", "whom to ask", "enquiry"],
+      "answer": "Contact details and office hours are listed on the official college website. For anything urgent, visiting the office in person during working hours is the surest way."
+    },
+    {
+      "id": "grievance",
+      "category": "Office",
+      "question": "Where can I report a problem or complaint?",
+      "keywords": ["complaint", "grievance", "ragging", "harassment", "report an issue", "help", "counsellor"],
+      "answer": "Colleges have committees for grievances, anti-ragging and student welfare. Details are displayed on campus and on the official website — you can also speak to your class teacher or mentor."
+    }
+  ]
+}
